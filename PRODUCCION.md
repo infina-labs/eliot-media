@@ -17,7 +17,10 @@ Eliot dio control total: producir y publicar sin pedir aprobación. Profit Formu
 - No eliminar publicaciones con pocas visualizaciones.
 - Replicar los temas, formatos y ganchos de los reels más exitosos.
 
-## Calendario automático 4 al día (28-nov al 12-dic-2026)
+## Calendario (desde 29-nov-2026: 1 al día a las 12:43, pedido de Eliot)
+- EP.008–EP.016 salen uno por día a las 12:43 (29-nov al 7-dic). EP.017–EP.060 están en pausa (status `on_hold`, sin fecha): NO producirlos hasta que Eliot lo pida.
+
+### Histórico: calendario 4 al día (28-nov)
 - Horarios (hora PR): 08:43, 12:43, 16:43, 19:43, en orden numérico. EP.005–EP.060 los publica la tarea recurrente «Eliot · Publicador 4/día» (las tareas individuales de EP.005–EP.014 se desactivaron). EP.015 se publicó antes por error de orden y se republica en su turno (status "produced", con `first_publish`).
 - `pillar` en schedule.json: A = 70 % autoridad, C = 20 % comercial educativo, X = 10 % experimental. Status: `planned` → `produced` → `published`.
 - La tarea «Eliot · Producción diaria» produce de madrugada los episodios del día. Mínimo 3,000 créditos de ElevenLabs de margen; si no alcanza, avisar y no generar.
