@@ -96,28 +96,28 @@
       "ep": "EP.011",
       "slug": "ep011",
       "title": "El error más caro al comprar placas solares",
-      "publish_at": "2026-12-02T12:43",
+      "publish_at": "2026-12-04T12:43",
       "status": "produced"
     },
     {
       "ep": "EP.012",
       "slug": "ep012",
       "title": "¿Qué hace realmente Genera PR?",
-      "publish_at": "2026-12-03T12:43",
+      "publish_at": "2026-12-07T12:43",
       "status": "produced"
     },
     {
       "ep": "EP.013",
       "slug": "ep013",
       "title": "¿Quién controla el precio de tu electricidad?",
-      "publish_at": "2026-12-04T12:43",
+      "publish_at": "2026-12-11T12:43",
       "status": "produced"
     },
     {
       "ep": "EP.014",
       "slug": "ep014",
       "title": "El poder del Negociado de Energía",
-      "publish_at": "2026-12-05T12:43",
+      "publish_at": "2026-12-14T12:43",
       "status": "produced"
     },
     {
@@ -125,7 +125,7 @@
       "slug": "ep015",
       "title": "¿Por qué tu factura de LUMA sube aunque gastes lo mismo?",
       "pillar": "A",
-      "publish_at": "2026-12-06T12:43",
+      "publish_at": "2026-12-18T12:43",
       "status": "produced",
       "first_publish": {
         "media_id": "18135787873706013",
@@ -138,7 +138,7 @@
       "slug": "ep016",
       "title": "Cómo leer tu factura de luz en 60 segundos",
       "pillar": "C",
-      "publish_at": "2026-12-07T12:43",
+      "publish_at": "2026-12-22T12:43",
       "status": "produced"
     },
     {
